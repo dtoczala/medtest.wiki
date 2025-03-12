@@ -1,9 +1,5 @@
-* ESTPT (Established Patient) – PPE, exam table paper
-
-* POST (Post Op Visit) – Exam gloves, blood pressure cuffs
-
-* LAB (Lab) – Blood draw kits, specimen cups, test tubes, gloves, masks
-
-* MAM (Mammogram) – Mammogram gowns, lead shields, gloves
-
-* PROC (Procedure) – Sterile surgical kits, gloves, masks
+* ESTPT (Established Patient) – gloves, masks, thermometer cover
+* POST (Post Op Visit) – Exam gloves, masks
+* LAB (Lab) – syringes, gloves, masks
+* MAM (Mammogram) – exam gown, gloves
+* CHEM (Chemotherapy) – masks, gloves
